@@ -1,0 +1,177 @@
+### Python ###
+# Python bytecode files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Python development tools
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+cython_debug/
+
+# Python virtual environments
+venv*/
+.venv*/
+env/
+ENV/
+
+/fake_data
+/daytona
+
+# Python package distribution/packaging
+dist/
+build/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+### Flask ###
+# Flask instance folder
+instance/
+
+# Flask cache
+.webassets-cache
+
+# Flask environment variable files
+.flaskenv
+
+### IDE ###
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm/IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Cursor
+.cursor/
+
+# Claude IDE
+.claude/
+
+### System Files ###
+# Mac OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+### Project Specific ###
+# Log files
+/log/
+*.log
+
+# Local history
+.history
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Local configuration files
+config.local.py
+settings.local.py
+
+# Test coverage reports
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+htmlcov/
+.hypothesis/
+
+# pytest
+.pytest_cache/
+.cache
+
+# Others
+.python-version
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Backup files
+*~
+*.bak
+*.backup
+*.orig
+*.rej
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+*.pid
+*.seed
+*.pid.lock
+
+# Runtime data
+pids/
+*.pid.lock
+
+# Security sensitive files
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+!resource/cert/*.crt.pem
+
+# Compressed files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.gz
+
+# Local development configuration
+local_settings.py
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Environment variable files
+.env
+.env.*
+!.env.template
+!.env.example
+!.env.sample
+**/.env.local
+
+# IDE development Todo folder
+todo
+
+# Cursor configuration files
+.cursor/
+
+# Working directory
+workspace/
